@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сфинксы</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header_inner">
+
+            <a href="/" class="logo">
+                <span class="logo_icon" aria-hidden="true">🐾</span>
+                <span class="logo_text">Sphinx<span class="logo_highlight">Blog</span></span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav_list">
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header_actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Сменить тему">
+                    <span class="theme-toggle_icon" aria-hidden="true">🌙</span>
+                </button>
+                <button class="btn btn-primary btn-small" id="ctaHeaderBtn">Связаться</button>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero_inner">
+                <div class="hero_content">
+                    <h1 class="hero_title">Лысые, но <span class="accent-text">невероятные</span></h1>
+                    <p class="hero_desc">Погрузитесь в мир канадских, донских и петербургских сфинксов. Уход, характер,
+                        фото и многое другое.</p>
+                    <div class="hero_buttons">
+                        <button class="btn btn-primary" id="ctaHeroBtn">Смотреть котиков</button>
+                        <a href="#about" class="btn btn-secondary">Узнать больше</a>
+                    </div>
+                </div>
+                <div class="hero_image">
+                    <img src="image/1.jpg" alt="Кот породы сфинкс крупным планом" class="hero_img" loading="lazy">
+                </div>
+            </div>
+        </section>
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section_title">Почему <span class="accent-text">сфинксы?</span></h2>
+
+                <div class="about_grid">
+
+                    <div class="about_card">
+                        <div class="about_icon" aria-hidden="true">❤️</div>
+                        <h3>Любовь к людям</h3>
+                        <p>Эти кошки обожают своих хозяев и всегда ищут контакта.</p>
+                    </div>
+
+                    <div class="about_card">
+                        <div class="about_icon" aria-hidden="true">🧠</div>
+                        <h3>Высокий интеллект</h3>
+                        <p>Легко обучаются, любят играть и решать головоломки.</p>
+                    </div>
+
+                    <div class="about_card">
+                        <div class="about_icon" aria-hidden="true">🛋️</div>
+                        <h3>Чистота в доме</h3> 
+                        <p>Отсутствие шерсти означает, что ваша одежда и мебель всегда будут чистыми.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <div class="container">
+                <h2 class="section_title">Наши <span class="accent-text">звезды</span></h2>
+                <p class="gallery_subtitle">Знакомьтесь с нашими любимцами и их уникальными чертами.</p>
+
+                <div class="gallery_filters">
+                    <button class="filter_btn active" data-filter="all">Все</button>
+                    <button class="filter_btn" data-filter="canadian">Канадские</button>
+                    <button class="filter_btn" data-filter="don">Донские</button>
+                    <button class="filter_btn" data-filter="peterburg">Петербургские</button>
+                </div>
+
+                <div class="gallery_grid" id="catGrid">
+
+
+                    <div class="cat_card" data-id="1" data-breed="canadian">
+                        <div class="cat_card_image">
+                            <img src="image/3.jpg" alt="Канадский сфинкс Басик" loading="lazy">
+                        </div>
+                        <div class="cat_card_info">
+                            <h3 class="cat_card_name">Басик</h3>
+                            <div class="cat_card_breed">Канадский сфинкс</div>
+                            <p class="cat_card_desc">Любит спать на плечах и мурлыкать.</p>
+                        </div>
+                    </div>
+
+                    <div class="cat_card" data-id="2" data-breed="don">
+                        <div class="cat_card_image">
+                            <img src="image/5.jpg" alt="Донской сфинкс Луна" loading="lazy">
+                        </div>
+                        <div class="cat_card_info">
+                            <h3 class="cat_card_name">Луна</h3>
+                            <div class="cat_card_breed">Донской сфинкс</div>
+                            <p class="cat_card_desc">Очень игривая и любит воду.</p>
+                        </div>
+                    </div>
+
+                    <div class="cat_card" data-id="3" data-breed="peterburg">
+                        <div class="cat_card_image">
+                            <img src="image/6.jpg" alt="Петербургский сфинкс Цезарь" loading="lazy">
+                        </div>
+                        <div class="cat_card_info">
+                            <h3 class="cat_card_name">Цезарь</h3>
+                            <div class="cat_card_breed">Петербургский сфинкс</div>
+                            <p class="cat_card_desc">Интеллигентный и спокойный.</p>
+                        </div>
+                    </div>
+
+                    <div class="cat_card" data-id="4" data-breed="canadian">
+                        <div class="cat_card_image">
+                            <img src="image/2 (1).jpg" alt="Канадский сфинкс Клеопатра" loading="lazy">
+                        </div>
+                        <div class="cat_card_info">
+                            <h3 class="cat_card_name">Клеопатра</h3>
+                            <div class="cat_card_breed">Канадский сфинкс</div>
+                            <p class="cat_card_desc">Настоящая королева, обожает внимание.</p>
+                        </div>
+                    </div>
+
+                    <div class="cat_card" data-id="5" data-breed="don">
+                        <div class="cat_card_image">
+                            <img src="image/4.webp" alt="Донской сфинкс Тоша" loading="lazy">
+                        </div>
+                        <div class="cat_card_info">
+                            <h3 class="cat_card_name">Тоша</h3>
+                            <div class="cat_card_breed">Донской сфинкс</div>
+                            <p class="cat_card_desc">Ласковый и очень голодный всегда.</p>
+                        </div>
+                    </div>
+
+                    <div class="cat_card" data-id="6" data-breed="peterburg">
+                        <div class="cat_card_image">
+                            <img src="image/7.jpg" alt="Петербургский сфинкс Шанель" loading="lazy">
+                        </div>
+                        <div class="cat_card_info">
+                            <h3 class="cat_card_name">Шанель</h3>
+                            <div class="cat_card_breed">Петербургский сфинкс</div>
+                            <p class="cat_card_desc">Элегантная и грациозная.</p>
+                        </div>
+                    </div>
+
+                </div> 
+            </div> 
+        </section>
+
+        <section class="contact" id="contacts">
+            <div class="container">
+                <div class="contact_inner">  
+
+                    <div class="contact_info">
+                        <h2 class="section_title">Свяжитесь <span class="accent-text">с нами</span></h2>
+                        <p>Остались вопросы? Напишите нам, и мы ответим в ближайшее время.</p>
+                        <div class="contact_socials">
+                            <a href="#" class="social_link">ВК</a>
+                            <a href="#" class="social_link">TG</a>
+                        </div>
+                    </div>
+
+                    <form class="contact_form" id="contactForm" novalidate>
+                    
+                        <div class="form_group">
+                            <label for="email">Ваш Email *</label>
+                            <input type="email" id="email" placeholder="example@mail.ru" required
+                                aria-describedby="emailError">
+                            <small class="form_error" id="emailError" aria-live="polite">Введите корректный
+                                email</small>
+                        </div>
+
+                        <div class="form_group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" placeholder="+7 (999) 123-45-67">
+                        </div>
+
+                        <div class="form_group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" rows="4" placeholder="Расскажите, что вас интересует..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Отправить</button>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main> 
+
+    <footer class="footer">
+        <div class="container footer_inner">
+            <div class="footer_copyright">
+                <p>© 2026 SphinxBlog. Все права защищены.</p>
+                <a href="#" id="privacyLink">Политика конфиденциальности</a>
+            </div>
+            <div class="footer_socials">
+                <a href="#" class="social_link">ВК</a>
+                <a href="#" class="social_link">TG</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="privacyModal" aria-hidden="true" role="dialog">
+        <div class="modal_content">
+            <button class="modal_close" id="modalClose" aria-label="Закрыть модальное окно">&times;</button>
+            <h2>Политика конфиденциальности</h2>
+            <p>Мы уважаем вашу конфиденциальность. Ваши данные используются только для связи с вами и не передаются
+                третьим лицам.</p>
+            <p>Отправляя форму, вы соглашаетесь с обработкой персональных данных.</p>
+            <button class="btn btn-primary" id="modalAccept">Принять</button>
+        </div>
+    </div>
+
+
+    <script src="skript.js"></script>
+
+</body>
+
+</html>
